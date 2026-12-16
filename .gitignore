@@ -1,0 +1,7 @@
+# test binaries and coverage
+*.test
+*.out
+coverage.*
+# editors
+.idea/
+.vscode/
