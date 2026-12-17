@@ -8,16 +8,16 @@
 | B: reusable components | done ([03](03-reusable-components.md)) |
 | C: source-to-target mapping | done ([05](05-source-target-mapping.md)) |
 | D: architecture | approved ([04](04-shared-module-architecture.md)) |
-| E: module and paota fork | **done locally**; publishing to GitHub pending |
+| E: module and paota fork | **done**: `go-observability` v0.1.0 and `siprtcio/paota` v1.1.15 published |
 | F: integrate into services | pending |
 | G: validation | module and paota done ([07](07-testing-report.md)); services pending |
 | H: final report | [08](08-final-summary.md), updated as F and G finish |
 
-## Stage E: publish (needs confirmation before each step)
+## Stage E: publish (done)
 
-1. Create the public repo `siprtcio/go-observability`, push `main`, tag `v0.1.0`.
-2. Fork `samcode4u/paota` as `siprtcio/paota`, push branch `feature/signature-headers` (commit "Carry custom headers on Signature"), tag `v1.1.15`.
-3. Switch `integration/go.mod` from the local `replace … => ../../paota` to `github.com/siprtcio/paota v1.1.15` and re-run the integration test.
+1. **Done:** Create the public repo `siprtcio/go-observability`, push `main`, tag `v0.1.0`.
+2. **Done:** Fork `samcode4u/paota` as `siprtcio/paota`, push branch `feature/signature-headers` (commit "Carry custom headers on Signature"), tag `v1.1.15`.
+3. **Done:** Switch `integration/go.mod` from the local `replace … => ../../paota` to `github.com/siprtcio/paota v1.1.15` and re-run the integration test.
 
 ## Stage F: per-service integration
 

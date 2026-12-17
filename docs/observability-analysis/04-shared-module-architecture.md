@@ -49,7 +49,7 @@ The fork `siprtcio/paota` (from `samcode4u/paota@66e48fe`, which is upstream v1.
   - Header mode: `SignatureFromAmqpHeadersAndBody` copies the non-reserved string headers into `Headers`.
   - Body mode: the body's `Headers` (with reserved keys removed) is used, and wire-only custom headers are added. The body's values win.
 
-The change is backward compatible: old publishers send no headers, and old consumers ignore them. The plan is to tag it `v1.1.15`. Each service adds:
+The change is backward compatible: old publishers send no headers, and old consumers ignore them. Tagged `v1.1.15` (commit `876c1ac`). Each service adds:
 
 ```
 replace github.com/surendratiwari3/paota => github.com/siprtcio/paota v1.1.15

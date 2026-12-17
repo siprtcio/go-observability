@@ -1,10 +1,10 @@
 # 08: Final summary
 
-*Status as of Stage E (module complete and tested locally). This file is updated as Stages F–H finish.*
+*Status as of Stage E (module and paota fork published). This file is updated as Stages F–H finish.*
 
 ## Delivered
 
-- **`github.com/siprtcio/go-observability`** (local; to be published as `v0.1.0`): eight packages covering:
+- **`github.com/siprtcio/go-observability`** (published: `v0.1.0`, commit `fd20b26`): eight packages covering:
   - OTel setup;
   - trace-correlated slog logging with redaction;
   - echo request logging and probes;
@@ -12,7 +12,7 @@
   - an opt-in goroutine fallback.
 
   It has no business types, reads no env and does not import paota.
-- **paota fork** (local commit `876c1ac`; to be published as `siprtcio/paota v1.1.15`): `Signature.Headers` carries custom AMQP headers in both header and body formats. It never overwrites paota's keys and is wire compatible with older versions.
+- **paota fork** (published: `github.com/siprtcio/paota v1.1.15`, commit `876c1ac`): `Signature.Headers` carries custom AMQP headers in both header and body formats. It never overwrites paota's keys and is wire compatible with older versions.
 - **Verified:**
   - Go 1.24.4 and Go 1.26.0;
   - race tests and vet clean;
@@ -44,7 +44,6 @@
 
 ## Remaining work
 
-1. Publish `siprtcio/go-observability` (tag `v0.1.0`) and `siprtcio/paota` (tag `v1.1.15`), after confirmation.
-2. Stage F: integrate msteamservice, then contactcenterservice, then taskrouter (see [06](06-implementation-plan.md)).
-3. Stage G: per-service validation and a live DEV trace check.
-4. Hand the gitops env and probe values for `dev-apistack` to the user (`qa-apistack` stays unchanged for now).
+1. Stage F: integrate msteamservice, then contactcenterservice, then taskrouter (see [06](06-implementation-plan.md)).
+2. Stage G: per-service validation and a live DEV trace check.
+3. Hand the gitops env and probe values for `dev-apistack` to the user (`qa-apistack` stays unchanged for now).
